@@ -1,5 +1,5 @@
 {
-    "version": "0.18.1-win.1",
+    "version": "0.18.1-win.2",
     "description": "Unofficial, unsigned x64 portable build of RNP (OpenPGP) from the r404r/rnp fork. Not an official rnpgp/rnp release.",
     "homepage": "https://github.com/r404r/rnp",
     "license": "BSD-2-Clause",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/r404r/rnp/releases/download/v0.18.1-win.1/rnp-windows-x64-portable.zip",
-            "hash": "77a10e8f47a184c2fdabd96f9dedb56f171fedeebe22ebd1a3a7dcd96666f791"
+            "url": "https://github.com/r404r/rnp/releases/download/v0.18.1-win.2/rnp-windows-x64-portable.zip",
+            "hash": "5886bf2bcd17ca2f0ed1e959c9e08a21865fc9c4a8bbf42d4dc691a53414361b"
         }
     },
     "extract_dir": "rnp-windows-x64-portable",
